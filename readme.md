@@ -26,6 +26,5 @@ I’m **lusparkl**, a Python dev based in Ukraine. I like building something tha
 * Spider Man is my favorite movie.
 * **Hobbies:** coding, reading, volleyball & gym.
 
-* https://github-readme-stats.hackclub.dev/api/wakatime?username=28488&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8
-
+<img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=28488&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8"/>
 
