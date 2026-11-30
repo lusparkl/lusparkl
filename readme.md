@@ -16,8 +16,7 @@ I’m **lusparkl**, a high school student and developer from Ukraine. I like bui
 - **NASA Space Apps Challenge** – [SeloAI](https://github.com/MykhailoTymoshenko08/NASA-Space-App) ([website](https://selo-ai-seven.vercel.app/))
 - **Eurekathon 2026** – [CrIE](https://devpost.com/software/crie)
 - **STEMergent Hacks 2026** – [UniMatch](https://devpost.com/software/unimatch-msfb8e)
-- **STEM2Connect AI Hackathon** – [Hempson](https://github.com/lusparkl/Hempson)
-- **Hack Club Horizons** – [StudySync](https://github.com/lusparkl/StudySync-backend) and [Deep Researcher](https://github.com/lusparkl/deep-researcher)
+
 
 ---
 
